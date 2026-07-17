@@ -1,0 +1,154 @@
+body{
+    background-color: aquamarine;
+}
+
+footer{
+position: relative; top: 300px;
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.i1{
+    width: 250px;
+}
+
+.i2{
+    width: 250px;
+}
+
+.i3{
+    width: 250px;
+}
+
+.redes{
+    width: 50px;
+}
+
+.t8{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: absolute; left: 75px; top: 60px;
+}
+
+.i4{
+    width: 250px;
+}
+
+.i5{
+    width: 250px;
+}
+
+.i6{
+    width: 250px;
+}
+
+.banner{
+    position: relative; top: 0px; left: 0;
+    width: 900px;
+}
+
+.mar{
+    width: 300px;
+    position: relative;
+}
+
+.avi{
+    width: 300px;
+    position: relative; left: 150px;
+}
+
+.ter{
+    width: 300px;
+    position: relative; left: 370px;
+}
+
+.alma{
+    width: 220px;
+    position: relative; left: 170px;
+}
+
+.t2{
+    text-align: center;
+    font-size: 25px;
+}
+
+.t3{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: relative; left: 20px;
+}
+
+.t4{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: absolute; left: 500px; top: 90px;
+}
+
+.t5{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: absolute; left: 1000px; top: 90px;
+}
+
+.t6{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: relative; left: 50px;
+}
+
+.t7{
+    color:  rgb(0, 4, 255);
+    font-size: 20px;
+    position: absolute; left: 500px; top: 370px;
+}
+
+.eslogan{
+    text-align: center;
+    color: rgb(18, 18, 117);
+    font-size: 50px;
+}
+
+.i7{
+    position: relative; left: 550px;
+}
+
+.Titulo{
+    color: rgb(18, 18, 117);
+    text-align: center;
+}
+
+.logo{
+    position: relative; top: 0; left: 900px;
+    height: 100px;
+}
+
+.navegacion{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+.navegacion{
+    text-decoration: none;
+    color: blue;
+    font-size: 20px;
+    position: relative;
+    font-family: sans-serif;
+}
+
+.navegacion a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: 0.3s ease-in-out;
+}
+
+.navegacion a:hover::after{
+    transform: scaleX(1);
+}
